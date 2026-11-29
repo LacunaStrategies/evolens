@@ -17,11 +17,12 @@ const constantsColors = {
   cancel: '#EB5757',
 };
 
-const constantsMargins = {
+const constantsSpacing = {
   sm: 2,
   md: 4,
   lg: 8,
   xl: 12,
+  screen_gutter: 20,
 };
 
 const constantsRadius = {
@@ -56,8 +57,8 @@ export const lightTheme = {
     borderGray: '#E8ECF4',
     iconGray: '#8BA1A8',
   },
-  margins: {
-    ...constantsMargins,
+  spacing: {
+    ...constantsSpacing,
   },
   radius: {
     ...constantsRadius,
@@ -83,8 +84,8 @@ export const darkTheme = {
     borderGray: '#2A2A2A',
     iconGray: '#8BA1A8',
   },
-  margins: {
-    ...constantsMargins,
+  spacing: {
+    ...constantsSpacing,
   },
   radius: {
     ...constantsRadius,
@@ -128,8 +129,8 @@ export const lightShadCnTheme = {
     sidebar_border: 'rgb(228, 228, 231)',
     sidebar_ring: 'rgb(159, 159, 169)',
   },
-  margins: {
-    ...constantsMargins,
+  spacing: {
+    ...constantsSpacing,
   },
   radius: {
     ...constantsRadius,
@@ -173,8 +174,8 @@ export const darkChadCnTheme = {
     sidebar_border: 'rgba(255, 255, 255, 0.1)',
     sidebar_ring: 'rgb(113, 113, 123)',
   },
-  margins: {
-    ...constantsMargins,
+  spacing: {
+    ...constantsSpacing,
   },
   radius: {
     ...constantsRadius,
