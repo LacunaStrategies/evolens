@@ -38,7 +38,11 @@ export const TextStyles = StyleSheet.create(() => ({
     lineHeight: ms(20),
     fontFamily: fonts.inter.regular,
   },
-
+  bodyExtraSmall: {
+    fontSize: ms(12),
+    lineHeight: ms(16),
+    fontFamily: fonts.inter.regular,
+  },
   // ── Emphasis (semiBold variants) ───────────────────────────
   bodyLargeSemiBold: {
     fontSize: ms(18),
@@ -55,7 +59,11 @@ export const TextStyles = StyleSheet.create(() => ({
     lineHeight: ms(20),
     fontFamily: fonts.inter.semiBold,
   },
-
+  bodyExtraSmallSemiBold: {
+    fontSize: ms(12),
+    lineHeight: ms(16),
+    fontFamily: fonts.inter.semiBold,
+  },
   // ── UI Elements ────────────────────────────────────────────
   button: {
     fontSize: ms(18),

@@ -1,7 +1,7 @@
 import { useUnistyles } from 'react-native-unistyles';
 
 /**
- * The active theme's tokens (`theme.colors.*`, `theme.margins.*`).
+ * The active theme's tokens (`theme.colors.*`, `theme.spacing.*`).
  *
  * Use it where a color has to be passed as a prop rather than a style — icon
  * colors, tab bar tints, `placeholderTextColor`. It's the one theme API that
