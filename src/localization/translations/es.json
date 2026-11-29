@@ -24,7 +24,8 @@
     "select_language": "Seleccionar idioma",
     "english": "Inglés",
     "spanish": "Español",
-    "arabic": "Árabe"
+    "arabic": "Árabe",
+    "version": "Versión"
   },
   "common": {
     "loading": "Cargando...",

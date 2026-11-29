@@ -24,7 +24,8 @@
     "select_language": "اختر اللغة",
     "english": "الإنجليزية",
     "spanish": "الإسبانية",
-    "arabic": "العربية"
+    "arabic": "العربية",
+    "version": "إصدار"
   },
   "common": {
     "loading": "جاري التحميل...",
